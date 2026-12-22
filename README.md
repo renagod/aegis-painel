@@ -1,7 +1,8 @@
 # Aegis · painel (protótipo)
 
 Painel web do protótipo de acompanhamento remoto do projeto Aegis Fall AI (UFU).
-Mostra os sinais vitais enviados pelo app Android (relógio → celular → Supabase) e permite pedir uma medição.
+Duas visões, cada uma com o seu código: o familiar vê só a frequência cardíaca das medições que ele pede; o operador (equipe)
+vê e controla o relógio e a cinta (app Android → Supabase).
 
 - Página: https://renagod.github.io/aegis-painel/
 - Acesso só com o link que contém o código do painel (`#t=...`), que **não** fica neste repositório.
